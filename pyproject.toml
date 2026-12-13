@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# Installs the Namandu libraries together. It contains no code of its own:
+# its dependencies are the product.
+name = "namandu"
+version = "0.1.0"
+description = "The Namandu libraries in one install: llmcore (one interface to many LLM providers), confy (configuration) and grimoire (prompts and tools)."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Araray Velho", email = "araray@gmail.com" }]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "namandu-llmcore>=0.54.0",
+    "namandu-confy>=0.4.4",
+    "namandu-grimoire>=0.4.2",
+]
+
+[project.urls]
+Repository = "https://github.com/araray/namandu"
+llmcore = "https://github.com/araray/llmcore"
+confy = "https://github.com/araray/confy"
+grimoire = "https://github.com/araray/grimoire"
+
+[tool.setuptools]
+py-modules = []
