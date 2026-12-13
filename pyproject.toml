@@ -3,11 +3,11 @@ requires = ["setuptools>=70", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-# Installs the Namandu libraries together. It contains no code of its own:
-# its dependencies are the product.
+# Installs the Namandu libraries and the Wairu command-line agent together.
+# It contains no code of its own: its dependencies are the product.
 name = "namandu"
-version = "0.1.0"
-description = "The Namandu libraries in one install: llmcore (one interface to many LLM providers), confy (configuration) and grimoire (prompts and tools)."
+version = "0.2.0"
+description = "Namandu in one install: llmcore (one interface to many LLM providers), confy (configuration), grimoire (prompts and tools) and wairu (the command-line agent)."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
@@ -27,6 +27,7 @@ dependencies = [
     "namandu-llmcore>=0.54.0",
     "namandu-confy>=0.4.4",
     "namandu-grimoire>=0.4.2",
+    "wairu>=0.3.1",
 ]
 
 [project.urls]
@@ -34,6 +35,7 @@ Repository = "https://github.com/araray/namandu"
 llmcore = "https://github.com/araray/llmcore"
 confy = "https://github.com/araray/confy"
 grimoire = "https://github.com/araray/grimoire"
+wairu = "https://github.com/araray/wairu"
 
 [tool.setuptools]
 py-modules = []
