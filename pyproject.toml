@@ -27,7 +27,7 @@ dependencies = [
     "namandu-llmcore>=0.54.0",
     "namandu-confy>=0.4.4",
     "namandu-grimoire>=0.4.2",
-    "wairu>=0.3.1",
+    "wairu>=0.3.0",
 ]
 
 [project.urls]
