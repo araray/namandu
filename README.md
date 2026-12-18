@@ -16,6 +16,12 @@ pip install namandu
 This package has no code of its own. It depends on the four packages, so
 installing it installs them.
 
+### Release 0.2.1
+
+This release installs Wairu 0.4.0 or later with llmcore 0.56.0,
+Confy 0.4.6 and Grimoire 0.4.4 as the minimum library versions.
+Use `wairu --version` after installation to check the CLI.
+
 Provider SDKs are extras of `namandu-llmcore`. Install the ones you use:
 
 ```bash

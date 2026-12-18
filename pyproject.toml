@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 # Installs the Namandu libraries and the Wairu command-line agent together.
 # It contains no code of its own: its dependencies are the product.
 name = "namandu"
-version = "0.2.0"
+version = "0.2.1"
 description = "Namandu in one install: llmcore (one interface to many LLM providers), confy (configuration), grimoire (prompts and tools) and wairu (the command-line agent)."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -24,10 +24,10 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "namandu-llmcore>=0.54.0",
-    "namandu-confy>=0.4.4",
-    "namandu-grimoire>=0.4.2",
-    "wairu>=0.3.0",
+    "namandu-llmcore>=0.56.0",
+    "namandu-confy>=0.4.6",
+    "namandu-grimoire>=0.4.4",
+    "wairu>=0.4.0",
 ]
 
 [project.urls]
